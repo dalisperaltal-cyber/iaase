@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desarrollar PRD"
+  short_description: "Redacta PRD claros y accionables"
+  default_prompt: "Use $develop-prd to create a complete product requirements document for a new release."

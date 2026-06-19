@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Spend Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Read-only local</p>
+          <h1>AI Spend Dashboard</h1>
+        </div>
+        <div class="status" id="status">Cargando</div>
+      </header>
+
+      <section class="metrics" id="metrics"></section>
+
+      <section class="controls">
+        <label>
+          Modelo
+          <select id="modelFilter"></select>
+        </label>
+        <label>
+          Desde
+          <input type="date" id="fromDate" />
+        </label>
+        <label>
+          Hasta
+          <input type="date" id="toDate" />
+        </label>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Gasto por dia</h2>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Dia</th><th>Sesiones</th><th>Tokens</th><th>Costo</th></tr></thead>
+              <tbody id="dayRows"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Gasto por modelo</h2>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Modelo</th><th>Sesiones</th><th>Tokens</th><th>Costo</th></tr></thead>
+              <tbody id="modelRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Sesiones</h2>
+        </div>
+        <div id="sessions" class="sessions"></div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Entorno local</h2>
+          </div>
+          <div id="environment" class="list"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Skills</h2>
+          </div>
+          <div id="skills" class="list"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Advertencias</h2>
+        </div>
+        <div id="warnings" class="list"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
